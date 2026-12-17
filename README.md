@@ -28,15 +28,8 @@ I am an undergraduate Computer Science student at **Iran University of Science a
   <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
   <img src="https://img.shields.io/badge/LaTeX-008080?style=for-the-badge&logo=latex&logoColor=white" alt="LaTeX" />
 </p>
 
----
 
-### GitHub Activity
-
-<p align="left">
-  <img src="https://streak-stats.demolab.com?user=soroushxy&theme=github-dark-blue&hide_border=true&background=0D1117" alt="GitHub Streak" />
-</p>
 
