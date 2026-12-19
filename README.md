@@ -1,25 +1,27 @@
-<div align="left">
+<p align="left">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="ascii_dark.svg" />
     <source media="(prefers-color-scheme: light)" srcset="ascii_light.svg" />
-    <img alt="Soroush Bayat ASCII Portrait" src="ascii_light.svg" />
+    <img align="left" width="230" alt="Soroush Bayat ASCII Portrait" src="ascii_light.svg" />
   </picture>
-</div>
+</p>
 
-<div align="left">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&vCenter=true&width=680&lines=Hi%2C+I'm+Soroush+Bayat+%F0%9F%91%8B;Computer+Science+Undergrad+%40+IUST;Machine+Learning+%26+Theoretical+Computer+Science" alt="Typing SVG" />
-</div>
+<br />
 
-<p align="left">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&vCenter=true&width=500&lines=Hi%2C+I'm+Soroush+Bayat+%F0%9F%91%8B;Computer+Science+Undergrad+%40+IUST;Machine+Learning+%26+Theoretical+Computer+Science" alt="Typing SVG" />
+
+<p>
   <a href="https://www.linkedin.com/in/soroush-bayat" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://amoozyar.ir" target="_blank">
+  <a href="https://amoozyarai.ir" target="_blank">
     <img src="https://img.shields.io/badge/Amoozyar-111827?style=flat-square&logo=googlechrome&logoColor=white" alt="Amoozyar" />
   </a>
 </p>
 
 I am an undergraduate Computer Science student at **Iran University of Science and Technology (IUST)**, working at the intersection of **Machine Learning**, **Theoretical Computer Science**, and **Software Engineering**.
+
+<br clear="left" />
 
 ---
 
