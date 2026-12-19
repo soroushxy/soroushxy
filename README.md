@@ -22,7 +22,7 @@ I am an undergraduate Computer Science student at **Iran University of Science a
 | **[Physics-Informed Anomaly Detection](https://github.com/soroushxy/physics-informed-hai-ad)** | Two-stage hybrid pipeline and `FNO-1D` spectral neural operator benchmark on the HAI 23.05 industrial control dataset. | `PyTorch` `FNO-1D` `Python` |
 | **[EEG Sleep Stage Classification](https://github.com/soroushxy/deepsleepnet-pytorch)** | Clean PyTorch & MNE implementations of **[DeepSleepNet](https://github.com/soroushxy/deepsleepnet-pytorch)** and **[TinySleepNet](https://github.com/soroushxy/tinysleepnet-pytorch)** on Sleep-EDF, alongside cross-modal knowledge distillation research. | `PyTorch` `MNE` `Python` |
 | **[Generative AI for Diabetes Prediction](https://github.com/soroushxy/ICWR2026)** | Official code for our **IEEE ICWR 2026** paper comparing Gaussian Noise, SMOTE, and CTGAN augmentation on PIMA & Pabna datasets. | `PyTorch` `CTGAN` `Scikit-Learn` |
-| **[Amoozyar](https://amoozyar.ir)** | Full-stack educational web platform built and deployed for university students. | `React` `FastAPI` `PostgreSQL` `Docker` |
+| **[Amoozyar](https://amoozyarai.ir)** | Full-stack educational web platform built and deployed for university students. | `React` `FastAPI` `PostgreSQL` `Docker` |
 | **Graceful Graph Labeling** *(Ongoing)* | High-performance C++ solvers and symbolic regression (`PySR`) for structural graph labeling research. | `C++` `CUDA` `PySR` |
 
 ---
@@ -55,6 +55,5 @@ I am an undergraduate Computer Science student at **Iran University of Science a
 **Web & Infrastructure**  
 <p align="left">
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
 </p>
