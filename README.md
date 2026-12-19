@@ -1,4 +1,12 @@
 <div align="left">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="ascii_dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="ascii_light.svg" />
+    <img alt="Soroush Bayat ASCII Portrait" src="ascii_light.svg" />
+  </picture>
+</div>
+
+<div align="left">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=58A6FF&vCenter=true&width=680&lines=Hi%2C+I'm+Soroush+Bayat+%F0%9F%91%8B;Computer+Science+Undergrad+%40+IUST;Machine+Learning+%26+Theoretical+Computer+Science" alt="Typing SVG" />
 </div>
 
